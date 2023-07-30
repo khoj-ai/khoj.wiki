@@ -9,5 +9,5 @@ https://github.com/khoj-ai/khoj/assets/6413477/ac26e55e-13a2-45fb-9348-3b90a62f7
 
 ### Offline Chat with Llama
 
-https://github.com/khoj-ai/khoj/assets/6413477/ed6a4606-b535-492b-9edc-bf13f602776c
+https://github.com/khoj-ai/khoj/assets/6413477/8a2029f5-dc21-4de8-9af9-9ba6100d695c
 
